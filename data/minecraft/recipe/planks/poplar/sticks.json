@@ -1,0 +1,8 @@
+{
+    "type": "stonecutting",
+    "ingredient": "poplar_planks",
+    "result": {
+        "id": "stick",
+        "count": 2
+    }
+}

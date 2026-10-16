@@ -1,0 +1,11 @@
+{
+    "type": "stonecutting",
+    "ingredient": [
+        "bamboo_block",
+        "stripped_bamboo_block"
+    ],
+    "result": {
+        "id": "bamboo_trapdoor",
+        "count": 4
+    }
+}

@@ -1,0 +1,11 @@
+{
+    "type": "stonecutting",
+    "ingredient": [
+        "jungle_log",
+        "stripped_jungle_log"
+    ],
+    "result": {
+        "id": "jungle_pressure_plate",
+        "count": 8
+    }
+}

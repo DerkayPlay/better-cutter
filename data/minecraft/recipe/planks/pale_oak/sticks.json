@@ -1,0 +1,8 @@
+{
+    "type": "stonecutting",
+    "ingredient": "pale_oak_planks",
+    "result": {
+        "id": "stick",
+        "count": 2
+    }
+}

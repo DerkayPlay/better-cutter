@@ -1,0 +1,11 @@
+{
+    "type": "stonecutting",
+    "ingredient": [
+        "spruce_log",
+        "stripped_spruce_log"
+    ],
+    "result": {
+        "id": "spruce_pressure_plate",
+        "count": 8
+    }
+}

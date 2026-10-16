@@ -1,0 +1,11 @@
+{
+    "type": "stonecutting",
+    "ingredient": [
+        "crimson_stem",
+        "stripped_crimson_stem"
+    ],
+    "result": {
+        "id": "stick",
+        "count": 4
+    }
+}

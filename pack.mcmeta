@@ -1,0 +1,10 @@
+{
+    "pack": {
+        "pack_format": 101.1,
+        "supported_formats": {
+            "min_inclusive": 101.1,
+            "max_inclusive": 150
+        },
+        "description": "Allows wood inside of the stonecutter"
+    }
+}

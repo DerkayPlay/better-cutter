@@ -1,0 +1,11 @@
+{
+    "type": "stonecutting",
+    "ingredient": [
+        "oak_log",
+        "stripped_oak_log"
+    ],
+    "result": {
+        "id": "oak_fence",
+        "count": 4
+    }
+}
