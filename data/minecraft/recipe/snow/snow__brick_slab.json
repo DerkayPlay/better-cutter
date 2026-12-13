@@ -1,8 +1,6 @@
 {
     "type": "stonecutting",
-    "ingredient": [
-        "snow_block"
-    ],
+    "ingredient": "snow_block",
     "result": {
         "id": "snow_brick_slab"
     },
