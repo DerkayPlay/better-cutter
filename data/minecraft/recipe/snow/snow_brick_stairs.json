@@ -1,0 +1,10 @@
+{
+    "type": "stonecutting",
+    "ingredient": [
+        "snow_block"
+    ],
+    "result": {
+        "id": "snow_brick_stairs"
+    },
+    "show_notification": true
+}

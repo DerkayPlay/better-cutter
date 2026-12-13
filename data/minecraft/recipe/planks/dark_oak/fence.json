@@ -3,5 +3,6 @@
     "ingredient": "dark_oak_planks",
     "result": {
         "id": "dark_oak_fence"
-    }
+    },
+    "show_notification": true
 }

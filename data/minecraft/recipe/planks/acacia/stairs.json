@@ -3,5 +3,6 @@
     "ingredient": "acacia_planks",
     "result": {
         "id": "acacia_stairs"
-    }
+    },
+    "show_notification": true
 }

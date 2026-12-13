@@ -3,5 +3,6 @@
     "ingredient": "poplar_planks",
     "result": {
         "id": "poplar_fence"
-    }
+    },
+    "show_notification": true
 }

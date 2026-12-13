@@ -4,5 +4,6 @@
     "result": {
         "id": "crimson_slab",
         "count": 2
-    }
+    },
+    "show_notification": true
 }

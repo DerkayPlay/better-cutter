@@ -4,5 +4,6 @@
     "result": {
         "id": "bamboo_trapdoor",
         "count": 2
-    }
+    },
+    "show_notification": true
 }

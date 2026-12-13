@@ -3,5 +3,6 @@
     "ingredient": "bamboo_planks",
     "result": {
         "id": "bamboo_fence"
-    }
+    },
+    "show_notification": true
 }

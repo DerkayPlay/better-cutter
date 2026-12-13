@@ -3,5 +3,6 @@
     "ingredient": "mangrove_planks",
     "result": {
         "id": "mangrove_stairs"
-    }
+    },
+    "show_notification": true
 }

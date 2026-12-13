@@ -3,5 +3,6 @@
     "ingredient": "spruce_planks",
     "result": {
         "id": "spruce_stairs"
-    }
+    },
+    "show_notification": true
 }

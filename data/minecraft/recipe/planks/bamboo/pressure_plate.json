@@ -4,5 +4,6 @@
     "result": {
         "id": "bamboo_pressure_plate",
         "count": 2
-    }
+    },
+    "show_notification": true
 }

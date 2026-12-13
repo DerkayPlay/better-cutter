@@ -3,5 +3,6 @@
     "ingredient": "jungle_planks",
     "result": {
         "id": "jungle_stairs"
-    }
+    },
+    "show_notification": true
 }

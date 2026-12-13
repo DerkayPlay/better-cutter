@@ -4,5 +4,6 @@
     "result": {
         "id": "birch_pressure_plate",
         "count": 2
-    }
+    },
+    "show_notification": true
 }

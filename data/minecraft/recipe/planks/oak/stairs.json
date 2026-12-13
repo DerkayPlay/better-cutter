@@ -3,5 +3,6 @@
     "ingredient": "oak_planks",
     "result": {
         "id": "oak_stairs"
-    }
+    },
+    "show_notification": true
 }

@@ -3,5 +3,6 @@
     "ingredient": "birch_planks",
     "result": {
         "id": "birch_fence"
-    }
+    },
+    "show_notification": true
 }

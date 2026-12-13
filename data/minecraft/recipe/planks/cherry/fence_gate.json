@@ -3,5 +3,6 @@
     "ingredient": "cherry_planks",
     "result": {
         "id": "cherry_fence_gate"
-    }
+    },
+    "show_notification": true
 }

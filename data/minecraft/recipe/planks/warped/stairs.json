@@ -3,5 +3,6 @@
     "ingredient": "warped_planks",
     "result": {
         "id": "warped_stairs"
-    }
+    },
+    "show_notification": true
 }

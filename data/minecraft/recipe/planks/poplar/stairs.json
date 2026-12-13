@@ -3,5 +3,6 @@
     "ingredient": "poplar_planks",
     "result": {
         "id": "poplar_stairs"
-    }
+    },
+    "show_notification": true
 }

@@ -3,5 +3,6 @@
     "ingredient": "warped_planks",
     "result": {
         "id": "warped_fence_gate"
-    }
+    },
+    "show_notification": true
 }

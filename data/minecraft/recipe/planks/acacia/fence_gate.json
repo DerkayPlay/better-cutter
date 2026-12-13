@@ -3,5 +3,6 @@
     "ingredient": "acacia_planks",
     "result": {
         "id": "acacia_fence_gate"
-    }
+    },
+    "show_notification": true
 }

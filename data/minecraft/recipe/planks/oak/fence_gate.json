@@ -3,5 +3,6 @@
     "ingredient": "oak_planks",
     "result": {
         "id": "oak_fence_gate"
-    }
+    },
+    "show_notification": true
 }

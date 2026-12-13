@@ -3,5 +3,6 @@
     "ingredient": "mangrove_planks",
     "result": {
         "id": "mangrove_fence"
-    }
+    },
+    "show_notification": true
 }
