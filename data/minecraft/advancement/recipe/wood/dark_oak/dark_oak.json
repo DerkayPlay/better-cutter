@@ -56,7 +56,7 @@
             "minecraft:planks/dark_oak/pressure_plate"
         ]
     },
-    "parent": "better-cutter:root",
+    "parent": "minecraft:recipe/wood/crimson/crimson",
     "display": {
         "icon": {
             "id": "minecraft:dark_oak_log"

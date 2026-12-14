@@ -1,0 +1,8 @@
+{
+    "type": "stonecutting",
+    "ingredient": "green_wool",
+    "result": {
+        "id": "green_carpet",
+        "count": 3
+    }
+}

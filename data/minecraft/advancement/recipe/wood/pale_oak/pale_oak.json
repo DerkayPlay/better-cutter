@@ -56,7 +56,7 @@
             "minecraft:planks/pale_oak/pressure_plate"
         ]
     },
-    "parent": "better-cutter:root",
+    "parent": "minecraft:recipe/wood/oak/oak",
     "display": {
         "icon": {
             "id": "minecraft:pale_oak_log"

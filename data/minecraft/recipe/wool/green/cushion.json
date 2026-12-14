@@ -1,0 +1,11 @@
+{
+    "type": "stonecutting",
+    "ingredient": [
+        "green_wool",
+        "green_wool_slab"
+    ],
+    "result": {
+        "id": "green_cushion",
+        "count": 2
+    }
+}

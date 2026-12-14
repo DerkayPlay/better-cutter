@@ -57,7 +57,7 @@
             
         ]
     },
-    "parent": "better-cutter:root",
+    "parent": "minecraft:recipe/wood/spruce/spruce",
     "display": {
         "icon": {
             "id": "minecraft:warped_stem"

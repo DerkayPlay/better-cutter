@@ -1,0 +1,11 @@
+{
+    "type": "stonecutting",
+    "ingredient": [
+        "cyan_wool",
+        "cyan_wool_slab"
+    ],
+    "result": {
+        "id": "cyan_cushion",
+        "count": 2
+    }
+}
