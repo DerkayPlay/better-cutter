@@ -12,7 +12,8 @@
         },
         "frame": "task",
         "announce_to_chat": false,
-        "show_toast": false
+        "show_toast": false,
+        "hidden": true
     },
     "criteria": {
         "impossible": {
