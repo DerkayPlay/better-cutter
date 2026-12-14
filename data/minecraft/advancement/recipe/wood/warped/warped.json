@@ -57,6 +57,7 @@
             
         ]
     },
+    "parent": "better-cutter:root",
     "display": {
         "icon": {
             "id": "minecraft:warped_stem"
@@ -67,7 +68,6 @@
         "description": {
             "text": "Unlocked Warped Wood"
         },
-        "background": "minecraft:textures/gui/advancements/backgrounds/stone.png",
         "frame": "task",
         "show_toast": true,
         "announce_to_chat": false

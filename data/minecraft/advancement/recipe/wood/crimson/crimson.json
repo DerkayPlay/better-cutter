@@ -56,6 +56,7 @@
             "minecraft:planks/crimson/pressure_plate"
         ]
     },
+    "parent": "better-cutter:root",
     "display": {
         "icon": {
             "id": "minecraft:crimson_stem"
@@ -66,7 +67,6 @@
         "description": {
             "text": "Unlocked Crimson Wood"
         },
-        "background": "minecraft:textures/gui/advancements/backgrounds/stone.png",
         "frame": "task",
         "show_toast": true,
         "announce_to_chat": false
