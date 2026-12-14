@@ -56,7 +56,7 @@
             "minecraft:planks/jungle/pressure_plate"
         ]
     },
-    "parent": "better-cutter:root",
+    "parent": "minecraft:recipe/wood/dark_oak/dark_oak",
     "display": {
         "icon": {
             "id": "minecraft:jungle_log"

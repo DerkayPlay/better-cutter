@@ -56,7 +56,7 @@
             "minecraft:planks/oak/pressure_plate"
         ]
     },
-    "parent": "better-cutter:root",
+    "parent": "minecraft:recipe/wood/mangrove/mangrove",
     "display": {
         "icon": {
             "id": "minecraft:oak_log"

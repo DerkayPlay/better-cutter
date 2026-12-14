@@ -56,7 +56,7 @@
             "minecraft:planks/acacia/pressure_plate"
         ]
     },
-    "parent": "better-cutter:root",
+    "parent": "better-cutter:wood",
     "display": {
         "icon": {
             "id": "minecraft:acacia_log"

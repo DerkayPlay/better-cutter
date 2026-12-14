@@ -56,7 +56,7 @@
             "minecraft:planks/poplar/pressure_plate"
         ]
     },
-    "parent": "better-cutter:root",
+    "parent": "minecraft:recipe/wood/pale_oak/pale_oak",
     "display": {
         "icon": {
             "id": "minecraft:poplar_log"

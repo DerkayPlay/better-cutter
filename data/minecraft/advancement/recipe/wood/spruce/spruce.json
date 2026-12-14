@@ -56,7 +56,7 @@
             "minecraft:planks/spruce/pressure_plate"
         ]
     },
-    "parent": "better-cutter:root",
+    "parent": "minecraft:recipe/wood/poplar/poplar",
     "display": {
         "icon": {
             "id": "minecraft:spruce_log"
