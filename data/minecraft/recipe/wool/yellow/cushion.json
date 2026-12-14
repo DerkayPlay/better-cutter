@@ -1,7 +1,8 @@
 {
     "type": "stonecutting",
     "ingredient": [
-        "yellow_wool"
+        "yellow_wool",
+        "yellow_wool_slab"
     ],
     "result": {
         "id": "yellow_cushion",

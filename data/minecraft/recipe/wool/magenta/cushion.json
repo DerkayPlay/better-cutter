@@ -1,7 +1,8 @@
 {
     "type": "stonecutting",
     "ingredient": [
-        "magenta_wool"
+        "magenta_wool",
+        "magenta_wool_slab"
     ],
     "result": {
         "id": "magenta_cushion",

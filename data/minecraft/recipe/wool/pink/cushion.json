@@ -1,7 +1,8 @@
 {
     "type": "stonecutting",
     "ingredient": [
-        "pink_wool"
+        "pink_wool",
+        "pink_wool_slab"
     ],
     "result": {
         "id": "pink_cushion",

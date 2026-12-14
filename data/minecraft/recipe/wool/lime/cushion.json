@@ -1,7 +1,8 @@
 {
     "type": "stonecutting",
     "ingredient": [
-        "lime_wool"
+        "lime_wool",
+        "lime_wool_slab"
     ],
     "result": {
         "id": "lime_cushion",

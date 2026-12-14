@@ -1,7 +1,8 @@
 {
     "type": "stonecutting",
     "ingredient": [
-        "light_gray_wool"
+        "light_gray_wool",
+        "light_gray_wool_slab"
     ],
     "result": {
         "id": "light_gray_cushion",

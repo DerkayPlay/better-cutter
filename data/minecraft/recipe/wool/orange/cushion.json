@@ -1,7 +1,8 @@
 {
     "type": "stonecutting",
     "ingredient": [
-        "orange_wool"
+        "orange_wool",
+        "orange_wool_slab"
     ],
     "result": {
         "id": "orange_cushion",
