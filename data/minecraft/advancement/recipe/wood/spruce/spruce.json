@@ -55,5 +55,19 @@
             "minecraft:planks/spruce/sticks",
             "minecraft:planks/spruce/pressure_plate"
         ]
+    },
+    "display": {
+        "icon": {
+            "id": "minecraft:spruce_log"
+        },
+        "title": {
+            "text": "Better Cutter"
+        },
+        "description": {
+            "text": "Unlocked Spruce Wood"
+        },
+        "background": "minecraft:textures/gui/advancements/backgrounds/stone.png",
+        "frame": "task",
+        "show_toast": true
     }
 }

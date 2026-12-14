@@ -56,5 +56,19 @@
             "minecraft:planks/warped/pressure_plate"
             
         ]
+    },
+    "display": {
+        "icon": {
+            "id": "minecraft:warped_stem"
+        },
+        "title": {
+            "text": "Better Cutter"
+        },
+        "description": {
+            "text": "Unlocked Warped Wood"
+        },
+        "background": "minecraft:textures/gui/advancements/backgrounds/stone.png",
+        "frame": "task",
+        "show_toast": true
     }
 }

@@ -55,5 +55,19 @@
             "minecraft:planks/bamboo/sticks",
             "minecraft:planks/bamboo/pressure_plate"
         ]
+    },
+    "display": {
+        "icon": {
+            "id": "minecraft:bamboo_block"
+        },
+        "title": {
+            "text": "Better Cutter"
+        },
+        "description": {
+            "text": "Unlocked Bamboo"
+        },
+        "background": "minecraft:textures/gui/advancements/backgrounds/stone.png",
+        "frame": "task",
+        "show_toast": true
     }
 }
