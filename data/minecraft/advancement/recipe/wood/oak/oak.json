@@ -1,31 +1,31 @@
 {
     "criteria": {
-        "has_jungle_log": {
+        "has_oak_log": {
             "trigger": "minecraft:inventory_changed",
             "conditions": {
                 "items": [
                     {
-                        "items": "minecraft:jungle_log"
+                        "items": "minecraft:oak_log"
                     }
                 ]
             }
         },
-        "has_stripped_jungle_log": {
+        "has_stripped_oak_log": {
             "trigger": "minecraft:inventory_changed",
             "conditions": {
                 "items": [
                     {
-                        "items": "minecraft:stripped_jungle_log"
+                        "items": "minecraft:stripped_oak_log"
                     }
                 ]
             }
         },
-        "has_jungle_planks": {
+        "has_oak_planks": {
             "trigger": "minecraft:inventory_changed",
             "conditions": {
                 "items": [
                     {
-                        "items": "minecraft:jungle_planks"
+                        "items": "minecraft:oak_planks"
                     }
                 ]
             }
@@ -33,9 +33,9 @@
     },
     "requirements": [
         [
-            "has_jungle_log",
-            "has_stripped_jungle_log",
-            "has_jungle_planks"
+            "has_oak_log",
+            "has_stripped_oak_log",
+            "has_oak_planks"
         ]
     ],
     "rewards": {
