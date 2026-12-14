@@ -1,0 +1,51 @@
+{
+    "criteria": {
+        "has_warped_stem": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:warped_stem"
+                    }
+                ]
+            }
+        },
+        "has_stripped_warped_stem": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:stripped_warped_stem"
+                    }
+                ]
+            }
+        },
+        "has_warped_planks": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:warped_planks"
+                    }
+                ]
+            }
+        }
+    },
+    "requirements": [
+        [
+            "has_warped_stem",
+            "has_stripped_warped_stem",
+            "has_warped_planks"
+        ]
+    ],
+    "rewards": {
+        "recipes": [
+            "minecraft:warped_pressure_plate",
+            "minecraft:warped_fence",
+            "minecraft:warped_stairs",
+            "minecraft:warped_slab",
+            "minecraft:warped_trapdoor",
+            "minecraft:warped_fence_gate"
+        ]
+    }
+}

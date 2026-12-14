@@ -1,0 +1,51 @@
+{
+    "criteria": {
+        "has_jungle_log": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:jungle_log"
+                    }
+                ]
+            }
+        },
+        "has_stripped_jungle_log": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:stripped_jungle_log"
+                    }
+                ]
+            }
+        },
+        "has_jungle_planks": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:jungle_planks"
+                    }
+                ]
+            }
+        }
+    },
+    "requirements": [
+        [
+            "has_jungle_log",
+            "has_stripped_jungle_log",
+            "has_jungle_planks"
+        ]
+    ],
+    "rewards": {
+        "recipes": [
+            "minecraft:jungle_pressure_plate",
+            "minecraft:jungle_fence",
+            "minecraft:jungle_stairs",
+            "minecraft:jungle_slab",
+            "minecraft:jungle_trapdoor",
+            "minecraft:jungle_fence_gate"
+        ]
+    }
+}

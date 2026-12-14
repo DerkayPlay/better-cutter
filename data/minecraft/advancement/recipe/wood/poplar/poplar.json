@@ -1,0 +1,51 @@
+{
+    "criteria": {
+        "has_poplar_log": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:poplar_log"
+                    }
+                ]
+            }
+        },
+        "has_stripped_poplar_log": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:stripped_poplar_log"
+                    }
+                ]
+            }
+        },
+        "has_poplar_planks": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:poplar_planks"
+                    }
+                ]
+            }
+        }
+    },
+    "requirements": [
+        [
+            "has_poplar_log",
+            "has_stripped_poplar_log",
+            "has_poplar_planks"
+        ]
+    ],
+    "rewards": {
+        "recipes": [
+            "minecraft:poplar_pressure_plate",
+            "minecraft:poplar_fence",
+            "minecraft:poplar_stairs",
+            "minecraft:poplar_slab",
+            "minecraft:poplar_trapdoor",
+            "minecraft:poplar_fence_gate"
+        ]
+    }
+}

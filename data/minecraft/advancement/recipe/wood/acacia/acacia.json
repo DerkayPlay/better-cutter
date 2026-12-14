@@ -1,0 +1,51 @@
+{
+    "criteria": {
+        "has_acacia_log": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:acacia_log"
+                    }
+                ]
+            }
+        },
+        "has_stripped_acacia_log": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:stripped_acacia_log"
+                    }
+                ]
+            }
+        },
+        "has_acacia_planks": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:acacia_planks"
+                    }
+                ]
+            }
+        }
+    },
+    "requirements": [
+        [
+            "has_acacia_log",
+            "has_stripped_acacia_log",
+            "has_acacia_planks"
+        ]
+    ],
+    "rewards": {
+        "recipes": [
+            "minecraft:acacia_pressure_plate",
+            "minecraft:acacia_fence",
+            "minecraft:acacia_stairs",
+            "minecraft:acacia_slab",
+            "minecraft:acacia_trapdoor",
+            "minecraft:acacia_fence_gate"
+        ]
+    }
+}

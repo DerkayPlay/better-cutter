@@ -1,0 +1,51 @@
+{
+    "criteria": {
+        "has_birch_log": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:birch_log"
+                    }
+                ]
+            }
+        },
+        "has_stripped_birch_log": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:stripped_birch_log"
+                    }
+                ]
+            }
+        },
+        "has_birch_planks": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:birch_planks"
+                    }
+                ]
+            }
+        }
+    },
+    "requirements": [
+        [
+            "has_birch_log",
+            "has_stripped_birch_log",
+            "has_birch_planks"
+        ]
+    ],
+    "rewards": {
+        "recipes": [
+            "minecraft:birch_pressure_plate",
+            "minecraft:birch_fence",
+            "minecraft:birch_stairs",
+            "minecraft:birch_slab",
+            "minecraft:birch_trapdoor",
+            "minecraft:birch_fence_gate"
+        ]
+    }
+}

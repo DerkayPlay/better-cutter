@@ -1,0 +1,51 @@
+{
+    "criteria": {
+        "has_spruce_log": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:spruce_log"
+                    }
+                ]
+            }
+        },
+        "has_stripped_spruce_log": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:stripped_spruce_log"
+                    }
+                ]
+            }
+        },
+        "has_spruce_planks": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:spruce_planks"
+                    }
+                ]
+            }
+        }
+    },
+    "requirements": [
+        [
+            "has_spruce_log",
+            "has_stripped_spruce_log",
+            "has_spruce_planks"
+        ]
+    ],
+    "rewards": {
+        "recipes": [
+            "minecraft:spruce_pressure_plate",
+            "minecraft:spruce_fence",
+            "minecraft:spruce_stairs",
+            "minecraft:spruce_slab",
+            "minecraft:spruce_trapdoor",
+            "minecraft:spruce_fence_gate"
+        ]
+    }
+}

@@ -1,0 +1,27 @@
+{
+    "criteria": {
+        "has_snow_block": {
+            "trigger": "inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "snow_block"
+                    }
+                ]
+            }
+        }
+    },
+    "requirements": [
+        [
+            "has_snow_block"
+        ]
+    ],
+    "rewards": {
+        "recipes": [
+            "snow_bricks",
+            "snow_brick_slab",
+            "snow_brick_stairs",
+            "snow_brick_wall"
+        ]
+    }
+}

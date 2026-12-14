@@ -1,0 +1,51 @@
+{
+    "criteria": {
+        "has_crimson_stem": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:crimson_stem"
+                    }
+                ]
+            }
+        },
+        "has_stripped_crimson_stem": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:stripped_crimson_stem"
+                    }
+                ]
+            }
+        },
+        "has_crimson_planks": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:crimson_planks"
+                    }
+                ]
+            }
+        }
+    },
+    "requirements": [
+        [
+            "has_crimson_stem",
+            "has_stripped_crimson_stem",
+            "has_crimson_planks"
+        ]
+    ],
+    "rewards": {
+        "recipes": [
+            "minecraft:crimson_pressure_plate",
+            "minecraft:crimson_fence",
+            "minecraft:crimson_stairs",
+            "minecraft:crimson_slab",
+            "minecraft:crimson_trapdoor",
+            "minecraft:crimson_fence_gate"
+        ]
+    }
+}
