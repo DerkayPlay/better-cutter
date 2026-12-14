@@ -1,0 +1,8 @@
+{
+    "type": "stonecutting",
+    "ingredient": "red_wool",
+    "result": {
+        "id": "red_wool_slab",
+        "count": 2
+    }
+}

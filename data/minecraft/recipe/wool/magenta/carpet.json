@@ -1,0 +1,8 @@
+{
+    "type": "stonecutting",
+    "ingredient": "magenta_wool",
+    "result": {
+        "id": "magenta_carpet",
+        "count": 3
+    }
+}

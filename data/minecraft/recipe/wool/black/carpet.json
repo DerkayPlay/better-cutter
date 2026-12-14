@@ -1,0 +1,8 @@
+{
+    "type": "stonecutting",
+    "ingredient": "black_wool",
+    "result": {
+        "id": "black_carpet",
+        "count": 3
+    }
+}
