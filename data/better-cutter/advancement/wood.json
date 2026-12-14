@@ -15,7 +15,7 @@
         "show_toast": false
     },
     "criteria": {
-        "impossible" {
+        "impossible": {
             "trigger": "minecraft:impossible"
         }
     }
