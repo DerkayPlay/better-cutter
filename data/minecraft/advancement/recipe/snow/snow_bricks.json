@@ -18,10 +18,10 @@
     ],
     "rewards": {
         "recipes": [
-            "snow_bricks",
-            "snow_brick_slab",
-            "snow_brick_stairs",
-            "snow_brick_wall"
+            "minecraft:snow/snow_bricks",
+            "minecraft:snow/snow_brick_slab",
+            "minecraft:snow/snow_brick_stairs",
+            "minecraft:snow/snow_brick_wall"
         ]
     }
 }
