@@ -40,12 +40,20 @@
     ],
     "rewards": {
         "recipes": [
-            "minecraft:crimson_pressure_plate",
-            "minecraft:crimson_fence",
-            "minecraft:crimson_stairs",
-            "minecraft:crimson_slab",
-            "minecraft:crimson_trapdoor",
-            "minecraft:crimson_fence_gate"
+            "minecraft:logs/crimson/fence_gate",
+            "minecraft:logs/crimson/fence",
+            "minecraft:logs/crimson/stairs",
+            "minecraft:logs/crimson/slabs",
+            "minecraft:logs/crimson/trapdoor",
+            "minecraft:logs/crimson/sticks",
+            "minecraft:logs/crimson/pressure_plate",
+            "minecraft:planks/crimson/fence_gate",
+            "minecraft:planks/crimson/fence",
+            "minecraft:planks/crimson/stairs",
+            "minecraft:planks/crimson/slabs",
+            "minecraft:planks/crimson/trapdoor",
+            "minecraft:planks/crimson/sticks",
+            "minecraft:planks/crimson/pressure_plate"
         ]
     }
 }

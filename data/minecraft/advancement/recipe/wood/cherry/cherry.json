@@ -40,12 +40,20 @@
     ],
     "rewards": {
         "recipes": [
-            "minecraft:cherry_pressure_plate",
-            "minecraft:cherry_fence",
-            "minecraft:cherry_stairs",
-            "minecraft:cherry_slab",
-            "minecraft:cherry_trapdoor",
-            "minecraft:cherry_fence_gate"
+            "minecraft:logs/cherry/fence_gate",
+            "minecraft:logs/cherry/fence",
+            "minecraft:logs/cherry/stairs",
+            "minecraft:logs/cherry/slabs",
+            "minecraft:logs/cherry/trapdoor",
+            "minecraft:logs/cherry/sticks",
+            "minecraft:logs/cherry/pressure_plate",
+            "minecraft:planks/cherry/fence_gate",
+            "minecraft:planks/cherry/fence",
+            "minecraft:planks/cherry/stairs",
+            "minecraft:planks/cherry/slabs",
+            "minecraft:planks/cherry/trapdoor",
+            "minecraft:planks/cherry/sticks",
+            "minecraft:planks/cherry/pressure_plate"
         ]
     }
 }

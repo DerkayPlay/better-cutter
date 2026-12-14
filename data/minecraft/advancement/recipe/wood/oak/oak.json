@@ -40,12 +40,20 @@
     ],
     "rewards": {
         "recipes": [
-            "minecraft:jungle_pressure_plate",
-            "minecraft:jungle_fence",
-            "minecraft:jungle_stairs",
-            "minecraft:jungle_slab",
-            "minecraft:jungle_trapdoor",
-            "minecraft:jungle_fence_gate"
+            "minecraft:logs/oak/fence_gate",
+            "minecraft:logs/oak/fence",
+            "minecraft:logs/oak/stairs",
+            "minecraft:logs/oak/slabs",
+            "minecraft:logs/oak/trapdoor",
+            "minecraft:logs/oak/sticks",
+            "minecraft:logs/oak/pressure_plate",
+            "minecraft:planks/oak/fence_gate",
+            "minecraft:planks/oak/fence",
+            "minecraft:planks/oak/stairs",
+            "minecraft:planks/oak/slabs",
+            "minecraft:planks/oak/trapdoor",
+            "minecraft:planks/oak/sticks",
+            "minecraft:planks/oak/pressure_plate"
         ]
     }
 }

@@ -40,12 +40,20 @@
     ],
     "rewards": {
         "recipes": [
-            "minecraft:mangrove_pressure_plate",
-            "minecraft:mangrove_fence",
-            "minecraft:mangrove_stairs",
-            "minecraft:mangrove_slab",
-            "minecraft:mangrove_trapdoor",
-            "minecraft:mangrove_fence_gate"
+            "minecraft:logs/mangrove/fence_gate",
+            "minecraft:logs/mangrove/fence",
+            "minecraft:logs/mangrove/stairs",
+            "minecraft:logs/mangrove/slabs",
+            "minecraft:logs/mangrove/trapdoor",
+            "minecraft:logs/mangrove/sticks",
+            "minecraft:logs/mangrove/pressure_plate",
+            "minecraft:planks/mangrove/fence_gate",
+            "minecraft:planks/mangrove/fence",
+            "minecraft:planks/mangrove/stairs",
+            "minecraft:planks/mangrove/slabs",
+            "minecraft:planks/mangrove/trapdoor",
+            "minecraft:planks/mangrove/sticks",
+            "minecraft:planks/mangrove/pressure_plate"
         ]
     }
 }

@@ -40,12 +40,20 @@
     ],
     "rewards": {
         "recipes": [
-            "minecraft:acacia_pressure_plate",
-            "minecraft:acacia_fence",
-            "minecraft:acacia_stairs",
-            "minecraft:acacia_slab",
-            "minecraft:acacia_trapdoor",
-            "minecraft:acacia_fence_gate"
+            "minecraft:logs/acacia/fence_gate",
+            "minecraft:logs/acacia/fence",
+            "minecraft:logs/acacia/stairs",
+            "minecraft:logs/acacia/slabs",
+            "minecraft:logs/acacia/trapdoor",
+            "minecraft:logs/acacia/sticks",
+            "minecraft:logs/acacia/pressure_plate",
+            "minecraft:planks/acacia/fence_gate",
+            "minecraft:planks/acacia/fence",
+            "minecraft:planks/acacia/stairs",
+            "minecraft:planks/acacia/slabs",
+            "minecraft:planks/acacia/trapdoor",
+            "minecraft:planks/acacia/sticks",
+            "minecraft:planks/acacia/pressure_plate"
         ]
     }
 }

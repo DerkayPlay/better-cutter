@@ -40,12 +40,20 @@
     ],
     "rewards": {
         "recipes": [
-            "minecraft:pale_oak_pressure_plate",
-            "minecraft:pale_oak_fence",
-            "minecraft:pale_oak_stairs",
-            "minecraft:pale_oak_slab",
-            "minecraft:pale_oak_trapdoor",
-            "minecraft:pale_oak_fence_gate"
+            "minecraft:logs/pale_oak/fence_gate",
+            "minecraft:logs/pale_oak/fence",
+            "minecraft:logs/pale_oak/stairs",
+            "minecraft:logs/pale_oak/slabs",
+            "minecraft:logs/pale_oak/trapdoor",
+            "minecraft:logs/pale_oak/sticks",
+            "minecraft:logs/pale_oak/pressure_plate",
+            "minecraft:planks/pale_oak/fence_gate",
+            "minecraft:planks/pale_oak/fence",
+            "minecraft:planks/pale_oak/stairs",
+            "minecraft:planks/pale_oak/slabs",
+            "minecraft:planks/pale_oak/trapdoor",
+            "minecraft:planks/pale_oak/sticks",
+            "minecraft:planks/pale_oak/pressure_plate"
         ]
     }
 }

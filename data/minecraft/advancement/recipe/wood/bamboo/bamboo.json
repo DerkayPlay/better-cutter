@@ -40,12 +40,20 @@
     ],
     "rewards": {
         "recipes": [
-            "minecraft:bamboo_pressure_plate",
-            "minecraft:bamboo_fence",
-            "minecraft:bamboo_stairs",
-            "minecraft:bamboo_slab",
-            "minecraft:bamboo_trapdoor",
-            "minecraft:bamboo_fence_gate"
+            "minecraft:logs/bamboo/fence_gate",
+            "minecraft:logs/bamboo/fence",
+            "minecraft:logs/bamboo/stairs",
+            "minecraft:logs/bamboo/slabs",
+            "minecraft:logs/bamboo/trapdoor",
+            "minecraft:logs/bamboo/sticks",
+            "minecraft:logs/bamboo/pressure_plate",
+            "minecraft:planks/bamboo/fence_gate",
+            "minecraft:planks/bamboo/fence",
+            "minecraft:planks/bamboo/stairs",
+            "minecraft:planks/bamboo/slabs",
+            "minecraft:planks/bamboo/trapdoor",
+            "minecraft:planks/bamboo/sticks",
+            "minecraft:planks/bamboo/pressure_plate"
         ]
     }
 }

@@ -40,12 +40,20 @@
     ],
     "rewards": {
         "recipes": [
-            "minecraft:poplar_pressure_plate",
-            "minecraft:poplar_fence",
-            "minecraft:poplar_stairs",
-            "minecraft:poplar_slab",
-            "minecraft:poplar_trapdoor",
-            "minecraft:poplar_fence_gate"
+            "minecraft:logs/poplar/fence_gate",
+            "minecraft:logs/poplar/fence",
+            "minecraft:logs/poplar/stairs",
+            "minecraft:logs/poplar/slabs",
+            "minecraft:logs/poplar/trapdoor",
+            "minecraft:logs/poplar/sticks",
+            "minecraft:logs/poplar/pressure_plate",
+            "minecraft:planks/poplar/fence_gate",
+            "minecraft:planks/poplar/fence",
+            "minecraft:planks/poplar/stairs",
+            "minecraft:planks/poplar/slabs",
+            "minecraft:planks/poplar/trapdoor",
+            "minecraft:planks/poplar/sticks",
+            "minecraft:planks/poplar/pressure_plate"
         ]
     }
 }

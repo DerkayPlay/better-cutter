@@ -40,12 +40,20 @@
     ],
     "rewards": {
         "recipes": [
-            "minecraft:dark_oak_pressure_plate",
-            "minecraft:dark_oak_fence",
-            "minecraft:dark_oak_stairs",
-            "minecraft:dark_oak_slab",
-            "minecraft:dark_oak_trapdoor",
-            "minecraft:dark_oak_fence_gate"
+            "minecraft:logs/dark_oak/fence_gate",
+            "minecraft:logs/dark_oak/fence",
+            "minecraft:logs/dark_oak/stairs",
+            "minecraft:logs/dark_oak/slabs",
+            "minecraft:logs/dark_oak/trapdoor",
+            "minecraft:logs/dark_oak/sticks",
+            "minecraft:logs/dark_oak/pressure_plate",
+            "minecraft:planks/dark_oak/fence_gate",
+            "minecraft:planks/dark_oak/fence",
+            "minecraft:planks/dark_oak/stairs",
+            "minecraft:planks/dark_oak/slabs",
+            "minecraft:planks/dark_oak/trapdoor",
+            "minecraft:planks/dark_oak/sticks",
+            "minecraft:planks/dark_oak/pressure_plate"
         ]
     }
 }

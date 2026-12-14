@@ -40,12 +40,20 @@
     ],
     "rewards": {
         "recipes": [
-            "minecraft:spruce_pressure_plate",
-            "minecraft:spruce_fence",
-            "minecraft:spruce_stairs",
-            "minecraft:spruce_slab",
-            "minecraft:spruce_trapdoor",
-            "minecraft:spruce_fence_gate"
+            "minecraft:logs/spruce/fence_gate",
+            "minecraft:logs/spruce/fence",
+            "minecraft:logs/spruce/stairs",
+            "minecraft:logs/spruce/slabs",
+            "minecraft:logs/spruce/trapdoor",
+            "minecraft:logs/spruce/sticks",
+            "minecraft:logs/spruce/pressure_plate",
+            "minecraft:planks/spruce/fence_gate",
+            "minecraft:planks/spruce/fence",
+            "minecraft:planks/spruce/stairs",
+            "minecraft:planks/spruce/slabs",
+            "minecraft:planks/spruce/trapdoor",
+            "minecraft:planks/spruce/sticks",
+            "minecraft:planks/spruce/pressure_plate"
         ]
     }
 }

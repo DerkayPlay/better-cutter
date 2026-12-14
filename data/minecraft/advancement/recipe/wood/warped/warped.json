@@ -40,12 +40,21 @@
     ],
     "rewards": {
         "recipes": [
-            "minecraft:warped_pressure_plate",
-            "minecraft:warped_fence",
-            "minecraft:warped_stairs",
-            "minecraft:warped_slab",
-            "minecraft:warped_trapdoor",
-            "minecraft:warped_fence_gate"
+            "minecraft:logs/warped/fence_gate",
+            "minecraft:logs/warped/fence",
+            "minecraft:logs/warped/stairs",
+            "minecraft:logs/warped/slabs",
+            "minecraft:logs/warped/trapdoor",
+            "minecraft:logs/warped/sticks",
+            "minecraft:logs/warped/pressure_plate",
+            "minecraft:planks/warped/fence_gate",
+            "minecraft:planks/warped/fence",
+            "minecraft:planks/warped/stairs",
+            "minecraft:planks/warped/slabs",
+            "minecraft:planks/warped/trapdoor",
+            "minecraft:planks/warped/sticks",
+            "minecraft:planks/warped/pressure_plate"
+            
         ]
     }
 }

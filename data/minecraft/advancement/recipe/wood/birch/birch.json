@@ -40,12 +40,20 @@
     ],
     "rewards": {
         "recipes": [
-            "minecraft:birch_pressure_plate",
-            "minecraft:birch_fence",
-            "minecraft:birch_stairs",
-            "minecraft:birch_slab",
-            "minecraft:birch_trapdoor",
-            "minecraft:birch_fence_gate"
+            "minecraft:logs/birch/fence_gate",
+            "minecraft:logs/birch/fence",
+            "minecraft:logs/birch/stairs",
+            "minecraft:logs/birch/slabs",
+            "minecraft:logs/birch/trapdoor",
+            "minecraft:logs/birch/sticks",
+            "minecraft:logs/birch/pressure_plate",
+            "minecraft:planks/birch/fence_gate",
+            "minecraft:planks/birch/fence",
+            "minecraft:planks/birch/stairs",
+            "minecraft:planks/birch/slabs",
+            "minecraft:planks/birch/trapdoor",
+            "minecraft:planks/birch/sticks",
+            "minecraft:planks/birch/pressure_plate"
         ]
     }
 }
