@@ -1,0 +1,10 @@
+{
+    "type": "stonecutting",
+    "ingredient": [
+        "purple_wool"
+    ],
+    "result": {
+        "id": "purple_cushion",
+        "count": 2
+    }
+}

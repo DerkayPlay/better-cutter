@@ -36,51 +36,82 @@
     "rewards": {
         "recipes": [
             "minecraft:wool/black/carpet",
+            "minecraft:wool/black/cushion",
             "minecraft:wool/black/slabs",
             "minecraft:wool/black/stairs",
+
             "minecraft:wool/blue/carpet",
+            "minecraft:wool/blue/cushion",
             "minecraft:wool/blue/slabs",
             "minecraft:wool/blue/stairs",
+
             "minecraft:wool/brown/carpet",
+            "minecraft:wool/brown/cushion",
             "minecraft:wool/brown/slabs",
             "minecraft:wool/brown/stairs",
+
             "minecraft:wool/cyan/carpet",
+            "minecraft:wool/cyan/cushion",
             "minecraft:wool/cyan/slabs",
             "minecraft:wool/cyan/stairs",
+
             "minecraft:wool/gray/carpet",
+            "minecraft:wool/gray/cushion",
             "minecraft:wool/gray/slabs",
             "minecraft:wool/gray/stairs",
+
             "minecraft:wool/green/carpet",
+            "minecraft:wool/green/cushion",
             "minecraft:wool/green/slabs",
             "minecraft:wool/green/stairs",
+
             "minecraft:wool/light_blue/carpet",
+            "minecraft:wool/light_blue/cushion",
             "minecraft:wool/light_blue/slabs",
             "minecraft:wool/light_blue/stairs",
+
             "minecraft:wool/light_gray/carpet",
+            "minecraft:wool/light_gray/cushion",
             "minecraft:wool/light_gray/slabs",
             "minecraft:wool/light_gray/stairs",
+
             "minecraft:wool/lime/carpet",
+            "minecraft:wool/lime/cushion",
             "minecraft:wool/lime/slabs",
             "minecraft:wool/lime/stairs",
+
             "minecraft:wool/magenta/carpet",
+            "minecraft:wool/magenta/cushion",
             "minecraft:wool/magenta/slabs",
             "minecraft:wool/magenta/stairs",
+
             "minecraft:wool/orange/carpet",
+            "minecraft:wool/orange/cushion",
             "minecraft:wool/orange/slabs",
             "minecraft:wool/orange/stairs",
+
             "minecraft:wool/pink/carpet",
+            "minecraft:wool/pink/cushion",
             "minecraft:wool/pink/slabs",
             "minecraft:wool/pink/stairs",
+
             "minecraft:wool/purple/carpet",
+            "minecraft:wool/purple/cushion",
             "minecraft:wool/purple/slabs",
             "minecraft:wool/purple/stairs",
+
             "minecraft:wool/red/carpet",
+            "minecraft:wool/red/cushion",
             "minecraft:wool/red/slabs",
             "minecraft:wool/red/stairs",
+
             "minecraft:wool/white/carpet",
+            "minecraft:wool/white/cushion",
             "minecraft:wool/white/slabs",
             "minecraft:wool/white/stairs",
+
             "minecraft:wool/yellow/carpet",
+            "minecraft:wool/yellow/cushion",
             "minecraft:wool/yellow/slabs",
             "minecraft:wool/yellow/stairs"
         ]
