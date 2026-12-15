@@ -1,0 +1,11 @@
+{
+    "type": "stonecutting",
+    "ingredient": [
+        "birch_wood",
+        "stripped_birch_wood"
+    ],
+    "result": {
+        "id": "birch_stairs",
+        "count": 16
+    }
+}

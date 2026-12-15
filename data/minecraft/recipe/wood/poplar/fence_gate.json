@@ -1,0 +1,11 @@
+{
+    "type": "stonecutting",
+    "ingredient": [
+        "poplar_wood",
+        "stripped_poplar_wood"
+    ],
+    "result": {
+        "id": "poplar_fence_gate",
+        "count": 16
+    }
+}

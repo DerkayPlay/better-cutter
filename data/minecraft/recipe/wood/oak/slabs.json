@@ -1,0 +1,11 @@
+{
+    "type": "stonecutting",
+    "ingredient": [
+        "oak_wood",
+        "stripped_oak_wood"
+    ],
+    "result": {
+        "id": "oak_slab",
+        "count": 32
+    }
+}

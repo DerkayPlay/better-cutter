@@ -1,0 +1,11 @@
+{
+    "type": "stonecutting",
+    "ingredient": [
+        "acacia_wood",
+        "stripped_acacia_wood"
+    ],
+    "result": {
+        "id": "stick",
+        "count": 16
+    }
+}

@@ -1,0 +1,11 @@
+{
+    "type": "stonecutting",
+    "ingredient": [
+        "warped_hyphae",
+        "stripped_warped_hyphae"
+    ],
+    "result": {
+        "id": "warped_pressure_plate",
+        "count": 32
+    }
+}

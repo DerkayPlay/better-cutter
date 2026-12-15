@@ -1,0 +1,11 @@
+{
+    "type": "stonecutting",
+    "ingredient": [
+        "dark_oak_wood",
+        "stripped_dark_oak_wood"
+    ],
+    "result": {
+        "id": "dark_oak_pressure_plate",
+        "count": 32
+    }
+}

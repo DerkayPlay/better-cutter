@@ -1,0 +1,11 @@
+{
+    "type": "stonecutting",
+    "ingredient": [
+        "jungle_wood",
+        "stripped_jungle_wood"
+    ],
+    "result": {
+        "id": "jungle_pressure_plate",
+        "count": 32
+    }
+}
