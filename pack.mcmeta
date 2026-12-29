@@ -3,6 +3,5 @@
         "min_format": 129,
         "max_format": 150,
         "description": "Allows wood inside of the stonecutter"
-    },
-        
+    }       
 }
