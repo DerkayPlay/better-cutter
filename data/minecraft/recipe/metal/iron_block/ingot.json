@@ -1,8 +1,8 @@
 {
     "type": "stonecutting",
-    "ingredient": "gold_block",
+    "ingredient": "iron_block",
     "result": {
-        "id": "gold_ingot",
+        "id": "iron_ingot",
         "count": 9
     },
     "show_notification": true

@@ -1,6 +1,6 @@
 {
     "type": "stonecutting",
-    "ingredient": "gold_block",
+    "ingredient": "gold_ingot",
     "result": {
         "id": "gold_nugget",
         "count": 9
