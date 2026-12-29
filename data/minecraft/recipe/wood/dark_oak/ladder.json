@@ -1,0 +1,12 @@
+{
+    "type": "stonecutting",
+    "ingredient": [
+        "dark_oak_wood",
+        "stripped_dark_oak_wood"
+    ],
+    "result": {
+        "id": "ladder",
+        "count": 8
+    },
+    "show_notification": true
+}

@@ -1,0 +1,12 @@
+{
+    "type": "stonecutting",
+    "ingredient": [
+        "jungle_log",
+        "stripped_jungle_log"
+    ],
+    "result": {
+        "id": "ladder",
+        "count": 4
+    },
+    "show_notification": true
+}

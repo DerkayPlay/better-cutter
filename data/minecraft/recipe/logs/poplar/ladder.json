@@ -1,0 +1,12 @@
+{
+    "type": "stonecutting",
+    "ingredient": [
+        "poplar_log",
+        "stripped_poplar_log"
+    ],
+    "result": {
+        "id": "ladder",
+        "count": 4
+    },
+    "show_notification": true
+}

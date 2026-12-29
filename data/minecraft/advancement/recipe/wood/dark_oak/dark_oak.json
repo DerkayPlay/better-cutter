@@ -20,6 +20,26 @@
                 ]
             }
         },
+        "has_dark_oak_wood": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:dark_oak_wood"
+                    }
+                ]
+            }
+        },
+        "has_stripped_dark_oak_wood": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:stripped_dark_oak_wood"
+                    }
+                ]
+            }
+        },
         "has_dark_oak_planks": {
             "trigger": "minecraft:inventory_changed",
             "conditions": {
@@ -35,6 +55,8 @@
         [
             "has_dark_oak_log",
             "has_stripped_dark_oak_log",
+            "has_dark_oak_wood",
+            "has_stripped_dark_oak_wood",
             "has_dark_oak_planks"
         ]
     ],
@@ -47,13 +69,25 @@
             "minecraft:logs/dark_oak/trapdoor",
             "minecraft:logs/dark_oak/sticks",
             "minecraft:logs/dark_oak/pressure_plate",
+            "minecraft:logs/dark_oak/ladder",
+
             "minecraft:planks/dark_oak/fence_gate",
             "minecraft:planks/dark_oak/fence",
             "minecraft:planks/dark_oak/stairs",
             "minecraft:planks/dark_oak/slabs",
             "minecraft:planks/dark_oak/trapdoor",
             "minecraft:planks/dark_oak/sticks",
-            "minecraft:planks/dark_oak/pressure_plate"
+            "minecraft:planks/dark_oak/pressure_plate",
+            "minecraft:planks/dark_oak/ladder",
+
+            "minecraft:wood/dark_oak/fence_gate",
+            "minecraft:wood/dark_oak/fence",
+            "minecraft:wood/dark_oak/stairs",
+            "minecraft:wood/dark_oak/slabs",
+            "minecraft:wood/dark_oak/trapdoor",
+            "minecraft:wood/dark_oak/sticks",
+            "minecraft:wood/dark_oak/pressure_plate",
+            "minecraft:wood/dark_oak/ladder"
         ]
     },
     "parent": "minecraft:recipe/wood/crimson/crimson",

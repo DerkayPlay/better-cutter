@@ -1,0 +1,12 @@
+{
+    "type": "stonecutting",
+    "ingredient": [
+        "spruce_wood",
+        "stripped_spruce_wood"
+    ],
+    "result": {
+        "id": "ladder",
+        "count": 8
+    },
+    "show_notification": true
+}

@@ -20,6 +20,26 @@
                 ]
             }
         },
+        "has_warped_hyphae": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:warped_hyphae"
+                    }
+                ]
+            }
+        },
+        "has_stripped_warped_hyphae": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:stripped_warped_hyphae"
+                    }
+                ]
+            }
+        },
         "has_warped_planks": {
             "trigger": "minecraft:inventory_changed",
             "conditions": {
@@ -35,6 +55,8 @@
         [
             "has_warped_stem",
             "has_stripped_warped_stem",
+            "has_warped_hyphae",
+            "has_stripped_warped_hyphae",
             "has_warped_planks"
         ]
     ],
@@ -47,13 +69,25 @@
             "minecraft:logs/warped/trapdoor",
             "minecraft:logs/warped/sticks",
             "minecraft:logs/warped/pressure_plate",
+            "minecraft:logs/warped/ladder",
+
             "minecraft:planks/warped/fence_gate",
             "minecraft:planks/warped/fence",
             "minecraft:planks/warped/stairs",
             "minecraft:planks/warped/slabs",
             "minecraft:planks/warped/trapdoor",
             "minecraft:planks/warped/sticks",
-            "minecraft:planks/warped/pressure_plate"
+            "minecraft:planks/warped/pressure_plate",
+            "minecraft:planks/warped/ladder",
+            
+            "minecraft:wood/warped/fence_gate",
+            "minecraft:wood/warped/fence",
+            "minecraft:wood/warped/stairs",
+            "minecraft:wood/warped/slabs",
+            "minecraft:wood/warped/trapdoor",
+            "minecraft:wood/warped/sticks",
+            "minecraft:wood/warped/pressure_plate",
+            "minecraft:wood/warped/ladder"
             
         ]
     },

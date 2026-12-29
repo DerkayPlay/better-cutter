@@ -20,6 +20,26 @@
                 ]
             }
         },
+        "has_pale_oak_wood": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:pale_oak_wood"
+                    }
+                ]
+            }
+        },
+        "has_stripped_pale_oak_wood": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:stripped_pale_oak_wood"
+                    }
+                ]
+            }
+        },
         "has_pale_oak_planks": {
             "trigger": "minecraft:inventory_changed",
             "conditions": {
@@ -35,6 +55,8 @@
         [
             "has_pale_oak_log",
             "has_stripped_pale_oak_log",
+            "has_pale_oak_wood",
+            "has_stripped_pale_oak_wood",
             "has_pale_oak_planks"
         ]
     ],
@@ -47,13 +69,25 @@
             "minecraft:logs/pale_oak/trapdoor",
             "minecraft:logs/pale_oak/sticks",
             "minecraft:logs/pale_oak/pressure_plate",
+            "minecraft:logs/pale_oak/ladder",
+
             "minecraft:planks/pale_oak/fence_gate",
             "minecraft:planks/pale_oak/fence",
             "minecraft:planks/pale_oak/stairs",
             "minecraft:planks/pale_oak/slabs",
             "minecraft:planks/pale_oak/trapdoor",
             "minecraft:planks/pale_oak/sticks",
-            "minecraft:planks/pale_oak/pressure_plate"
+            "minecraft:planks/pale_oak/pressure_plate",
+            "minecraft:planks/pale_oak/ladder",
+
+            "minecraft:wood/pale_oak/fence_gate",
+            "minecraft:wood/pale_oak/fence",
+            "minecraft:wood/pale_oak/stairs",
+            "minecraft:wood/pale_oak/slabs",
+            "minecraft:wood/pale_oak/trapdoor",
+            "minecraft:wood/pale_oak/sticks",
+            "minecraft:wood/pale_oak/pressure_plate",
+            "minecraft:wood/pale_oak/ladder"
         ]
     },
     "parent": "minecraft:recipe/wood/oak/oak",

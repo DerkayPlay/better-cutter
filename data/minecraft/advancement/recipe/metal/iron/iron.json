@@ -1,0 +1,60 @@
+{
+    "criteria": {
+        "has_iron_block": {
+            "trigger": "inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "iron_block"
+                    }
+                ]
+            }
+        },
+        "has_iron_ingot":  {
+            "trigger": "inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "iron_ingot"
+                    }
+                ]
+            }
+        }
+    },
+    "requirements": [
+        [
+            "has_iron_block",
+            "has_iron_ingot"
+        ]
+    ],
+    "rewards": {
+        "recipes": [
+            "minecraft:metal/iron_block/bars",
+            "minecraft:metal/iron_block/chain",
+            "minecraft:metal/iron_block/door",
+            "minecraft:metal/iron_block/horse_armor",
+            "minecraft:metal/iron_block/ingot",
+            "minecraft:metal/iron_block/nautilus_armor",
+            "minecraft:metal/iron_block/trapdoor",
+            "minecraft:metal/iron_block/bucket",
+
+            "minecraft:metal/iron_ingot/chain",
+            "minecraft:metal/iron_ingot/nugget"
+        ]
+    },
+    "parent": "better-cutter:metal",
+    "display": {
+        "icon": {
+            "id": "minecraft:iron_block"
+        },
+        "title": {
+            "text": "Better Cutter"
+        },
+        "description": {
+            "text": "Unlocked Iron"
+        },
+        "frame": "task",
+        "show_toast": true,
+        "announce_to_chat": false
+    }
+}

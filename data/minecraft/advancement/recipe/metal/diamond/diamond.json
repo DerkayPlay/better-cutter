@@ -1,0 +1,52 @@
+{
+    "criteria": {
+        "has_diamond_block": {
+            "trigger": "inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "diamond_block"
+                    }
+                ]
+            }
+        },
+        "has_diamond": {
+            "trigger": "inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "diamond"
+                    }
+                ]
+            }
+        }
+    },
+    "requirements": [
+        [
+            "has_diamond_block",
+            "has_diamond"
+        ]
+    ],
+    "rewards": {
+        "recipes": [
+            "minecraft:metal/diamond_block/horse_armor",
+            "minecraft:metal/diamond_block/nautilus_armor",
+            "minecraft:metal/diamond_block/diamond"
+        ]
+    },
+    "parent": "minecraft:recipe/metal/gold/gold",
+    "display": {
+        "icon": {
+            "id": "minecraft:diamond_block"
+        },
+        "title": {
+            "text": "Better Cutter"
+        },
+        "description": {
+            "text": "Unlocked Diamond"
+        },
+        "frame": "task",
+        "show_toast": true,
+        "announce_to_chat": false
+    }
+}

@@ -1,0 +1,55 @@
+{
+    "criteria": {
+        "has_gold_block": {
+            "trigger": "inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "gold_block"
+                    }
+                ]
+            }
+        },
+        "has_gold_ingot":  {
+            "trigger": "inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "gold_ingot"
+                    }
+                ]
+            }
+        }
+    },
+    "requirements": [
+        [
+            "has_gold_block",
+            "has_gold_ingot"
+        ]
+    ],
+    "rewards": {
+        "recipes": [
+            "minecraft:metal/gold_block/horse_armor",
+            "minecraft:metal/gold_block/ingot",
+            "minecraft:metal/gold_block/nautilus_armor",
+            "minecraft:metal/gold_block/nugget",
+
+            "minecraft:metal/gold_ingot/nugget"
+        ]
+    },
+    "parent": "minecraft:recipe/metal/iron/iron",
+    "display": {
+        "icon": {
+            "id": "minecraft:gold_block"
+        },
+        "title": {
+            "text": "Better Cutter"
+        },
+        "description": {
+            "text": "Unlocked Gold"
+        },
+        "frame": "task",
+        "show_toast": true,
+        "announce_to_chat": false
+    }
+}

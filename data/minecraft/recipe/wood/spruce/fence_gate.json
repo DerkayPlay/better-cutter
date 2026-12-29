@@ -1,0 +1,11 @@
+{
+    "type": "stonecutting",
+    "ingredient": [
+        "spruce_wood",
+        "stripped_spruce_wood"
+    ],
+    "result": {
+        "id": "spruce_fence_gate",
+        "count": 16
+    }
+}

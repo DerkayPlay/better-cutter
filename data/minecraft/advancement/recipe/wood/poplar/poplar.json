@@ -20,6 +20,26 @@
                 ]
             }
         },
+        "has_poplar_wood": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:poplar_wood"
+                    }
+                ]
+            }
+        },
+        "has_stripped_poplar_wood": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:stripped_poplar_wood"
+                    }
+                ]
+            }
+        },
         "has_poplar_planks": {
             "trigger": "minecraft:inventory_changed",
             "conditions": {
@@ -35,6 +55,8 @@
         [
             "has_poplar_log",
             "has_stripped_poplar_log",
+            "has_poplar_wood",
+            "has_stripped_poplar_wood",
             "has_poplar_planks"
         ]
     ],
@@ -47,13 +69,25 @@
             "minecraft:logs/poplar/trapdoor",
             "minecraft:logs/poplar/sticks",
             "minecraft:logs/poplar/pressure_plate",
+            "minecraft:logs/poplar/ladder",
+
             "minecraft:planks/poplar/fence_gate",
             "minecraft:planks/poplar/fence",
             "minecraft:planks/poplar/stairs",
             "minecraft:planks/poplar/slabs",
             "minecraft:planks/poplar/trapdoor",
             "minecraft:planks/poplar/sticks",
-            "minecraft:planks/poplar/pressure_plate"
+            "minecraft:planks/poplar/pressure_plate",
+            "minecraft:planks/poplar/ladder",
+
+            "minecraft:wood/poplar/fence_gate",
+            "minecraft:wood/poplar/fence",
+            "minecraft:wood/poplar/stairs",
+            "minecraft:wood/poplar/slabs",
+            "minecraft:wood/poplar/trapdoor",
+            "minecraft:wood/poplar/sticks",
+            "minecraft:wood/poplar/pressure_plate",
+            "minecraft:wood/poplar/ladder"
         ]
     },
     "parent": "minecraft:recipe/wood/pale_oak/pale_oak",

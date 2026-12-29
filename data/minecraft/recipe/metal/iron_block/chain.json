@@ -1,0 +1,9 @@
+{
+    "type": "stonecutting",
+    "ingredient": "iron_block",
+    "result": {
+        "id": "iron_chain",
+        "count": 4
+    },
+    "show_notification": true
+}

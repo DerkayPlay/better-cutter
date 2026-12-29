@@ -20,6 +20,26 @@
                 ]
             }
         },
+        "has_jungle_wood": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:jungle_wood"
+                    }
+                ]
+            }
+        },
+        "has_stripped_jungle_wood": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:stripped_jungle_wood"
+                    }
+                ]
+            }
+        },
         "has_jungle_planks": {
             "trigger": "minecraft:inventory_changed",
             "conditions": {
@@ -35,6 +55,8 @@
         [
             "has_jungle_log",
             "has_stripped_jungle_log",
+            "has_jungle_wood",
+            "has_stripped_jungle_wood",
             "has_jungle_planks"
         ]
     ],
@@ -47,13 +69,25 @@
             "minecraft:logs/jungle/trapdoor",
             "minecraft:logs/jungle/sticks",
             "minecraft:logs/jungle/pressure_plate",
+            "minecraft:logs/jungle/ladder",
+
             "minecraft:planks/jungle/fence_gate",
             "minecraft:planks/jungle/fence",
             "minecraft:planks/jungle/stairs",
             "minecraft:planks/jungle/slabs",
             "minecraft:planks/jungle/trapdoor",
             "minecraft:planks/jungle/sticks",
-            "minecraft:planks/jungle/pressure_plate"
+            "minecraft:planks/jungle/pressure_plate",
+            "minecraft:planks/jungle/ladder",
+
+            "minecraft:wood/jungle/fence_gate",
+            "minecraft:wood/jungle/fence",
+            "minecraft:wood/jungle/stairs",
+            "minecraft:wood/jungle/slabs",
+            "minecraft:wood/jungle/trapdoor",
+            "minecraft:wood/jungle/sticks",
+            "minecraft:wood/jungle/pressure_plate",
+            "minecraft:wood/jungle/ladder"
         ]
     },
     "parent": "minecraft:recipe/wood/dark_oak/dark_oak",

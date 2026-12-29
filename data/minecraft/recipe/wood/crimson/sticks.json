@@ -1,0 +1,11 @@
+{
+    "type": "stonecutting",
+    "ingredient": [
+        "crimson_hyphae",
+        "stripped_crimson_hyphae"
+    ],
+    "result": {
+        "id": "stick",
+        "count": 16
+    }
+}

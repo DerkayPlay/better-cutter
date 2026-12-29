@@ -16,8 +16,8 @@
         "hidden": true
     },
     "criteria": {
-        "impossible": {
-            "trigger": "minecraft:impossible"
+        "tick": {
+            "trigger": "minecraft:tick"
         }
     }
 }

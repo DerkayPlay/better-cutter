@@ -1,0 +1,8 @@
+{
+    "type": "stonecutting",
+    "ingredient": "iron_block",
+    "result": {
+        "id": "iron_horse_armor"
+    },
+    "show_notification": true
+}

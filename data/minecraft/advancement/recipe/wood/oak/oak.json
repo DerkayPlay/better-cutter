@@ -20,6 +20,26 @@
                 ]
             }
         },
+        "has_oak_wood": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:oak_wood"
+                    }
+                ]
+            }
+        },
+        "has_stripped_oak_wood": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:stripped_oak_wood"
+                    }
+                ]
+            }
+        },
         "has_oak_planks": {
             "trigger": "minecraft:inventory_changed",
             "conditions": {
@@ -35,6 +55,8 @@
         [
             "has_oak_log",
             "has_stripped_oak_log",
+            "has_oak_wood",
+            "has_stripped_oak_wood",
             "has_oak_planks"
         ]
     ],
@@ -47,13 +69,17 @@
             "minecraft:logs/oak/trapdoor",
             "minecraft:logs/oak/sticks",
             "minecraft:logs/oak/pressure_plate",
+            "minecraft:logs/oak/ladder",
+            
+            
             "minecraft:planks/oak/fence_gate",
             "minecraft:planks/oak/fence",
             "minecraft:planks/oak/stairs",
             "minecraft:planks/oak/slabs",
             "minecraft:planks/oak/trapdoor",
             "minecraft:planks/oak/sticks",
-            "minecraft:planks/oak/pressure_plate"
+            "minecraft:planks/oak/pressure_plate",
+            "minecraft:planks/oak/ladder"
         ]
     },
     "parent": "minecraft:recipe/wood/mangrove/mangrove",

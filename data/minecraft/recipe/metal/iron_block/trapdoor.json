@@ -1,0 +1,9 @@
+{
+    "type": "stonecutting",
+    "ingredient": "iron_block",
+    "result": {
+        "id": "iron_trapdoor",
+        "count": 3
+    },
+    "show_notification": true
+}

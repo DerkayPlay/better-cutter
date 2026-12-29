@@ -1,0 +1,11 @@
+{
+    "type": "stonecutting",
+    "ingredient": [
+        "cherry_wood",
+        "stripped_cherry_wood"
+    ],
+    "result": {
+        "id": "cherry_slab",
+        "count": 32
+    }
+}
