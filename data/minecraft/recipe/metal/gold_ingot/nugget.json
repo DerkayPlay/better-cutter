@@ -1,9 +1,0 @@
-{
-    "type": "stonecutting",
-    "ingredient": "gold_ingot",
-    "result": {
-        "id": "gold_nugget",
-        "count": 9
-    },
-    "show_notification": true
-}

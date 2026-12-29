@@ -1,6 +1,6 @@
 {
     "type": "stonecutting",
-    "ingredient": "iron_block",
+    "ingredient": "iron_ingot",
     "result": {
         "id": "iron_nugget",
         "count": 9
