@@ -42,7 +42,7 @@
             "minecraft:metal/iron_ingot/nugget"
         ]
     },
-    "parent": "better-cutter:root",
+    "parent": "better-cutter:metal",
     "display": {
         "icon": {
             "id": "minecraft:iron_block"

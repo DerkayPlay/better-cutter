@@ -15,8 +15,8 @@
         "announce_to_chat": false
     },
     "criteria": {
-        "impossible": {
-            "trigger": "minecraft:impossible"
+        "tick": {
+            "trigger": "minecraft:tick"
         }
     }
 }
