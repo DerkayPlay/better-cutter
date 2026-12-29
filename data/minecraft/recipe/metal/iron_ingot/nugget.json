@@ -1,0 +1,9 @@
+{
+    "type": "stonecutting",
+    "ingredient": "iron_block",
+    "result": {
+        "id": "iron_nugget",
+        "count": 9
+    },
+    "show_notification": true
+}

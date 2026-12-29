@@ -1,0 +1,12 @@
+{
+    "type": "stonecutting",
+    "ingredient": [
+        "acacia_log",
+        "stripped_acacia_log"
+    ],
+    "result": {
+        "id": "ladder",
+        "count": 4
+    },
+    "show_notification": true
+}

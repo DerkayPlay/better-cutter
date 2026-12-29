@@ -1,0 +1,9 @@
+{
+    "type": "stonecutting",
+    "ingredient": "oak_planks",
+    "result": {
+        "id": "ladder",
+        "count": 2
+    },
+    "show_notification": true
+}

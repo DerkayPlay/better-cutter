@@ -1,0 +1,12 @@
+{
+    "type": "stonecutting",
+    "ingredient": [
+        "warped_stem",
+        "stripped_warped_stem"
+    ],
+    "result": {
+        "id": "ladder",
+        "count": 4
+    },
+    "show_notification": true
+}

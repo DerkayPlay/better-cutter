@@ -20,6 +20,26 @@
                 ]
             }
         },
+        "has_acacia_wood": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:acacia_wood"
+                    }
+                ]
+            }
+        },
+        "has_stripped_acacia_wood": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:stripped_acacia_wood"
+                    }
+                ]
+            }
+        },
         "has_acacia_planks": {
             "trigger": "minecraft:inventory_changed",
             "conditions": {
@@ -35,6 +55,8 @@
         [
             "has_acacia_log",
             "has_stripped_acacia_log",
+            "has_acacia_wood",
+            "has_stripped_acacia_wood",
             "has_acacia_planks"
         ]
     ],
@@ -47,13 +69,26 @@
             "minecraft:logs/acacia/trapdoor",
             "minecraft:logs/acacia/sticks",
             "minecraft:logs/acacia/pressure_plate",
+            "minecraft:logs/acacia/ladder",
+            "minecraft:logs/acacia/ladder",
+
             "minecraft:planks/acacia/fence_gate",
             "minecraft:planks/acacia/fence",
             "minecraft:planks/acacia/stairs",
             "minecraft:planks/acacia/slabs",
             "minecraft:planks/acacia/trapdoor",
             "minecraft:planks/acacia/sticks",
-            "minecraft:planks/acacia/pressure_plate"
+            "minecraft:planks/acacia/pressure_plate",
+            "minecraft:planks/acacia/ladder",
+            
+            "minecraft:wood/acacia/fence_gate",
+            "minecraft:wood/acacia/fence",
+            "minecraft:wood/acacia/stairs",
+            "minecraft:wood/acacia/slabs",
+            "minecraft:wood/acacia/trapdoor",
+            "minecraft:wood/acacia/sticks",
+            "minecraft:wood/acacia/pressure_plate",
+            "minecraft:wood/acacia/ladder"
         ]
     },
     "parent": "better-cutter:wood",

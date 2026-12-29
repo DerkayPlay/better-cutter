@@ -20,6 +20,26 @@
                 ]
             }
         },
+        "has_crimson_hyphae": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:crimson_hyphae"
+                    }
+                ]
+            }
+        },
+        "has_stripped_crimson_hyphae": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:stripped_crimson_hyphae"
+                    }
+                ]
+            }
+        },
         "has_crimson_planks": {
             "trigger": "minecraft:inventory_changed",
             "conditions": {
@@ -35,6 +55,8 @@
         [
             "has_crimson_stem",
             "has_stripped_crimson_stem",
+            "has_crimson_hyphae",
+            "has_stripped_crimson_hyphae",
             "has_crimson_planks"
         ]
     ],
@@ -47,13 +69,25 @@
             "minecraft:logs/crimson/trapdoor",
             "minecraft:logs/crimson/sticks",
             "minecraft:logs/crimson/pressure_plate",
+            "minecraft:logs/crimson/ladder",
+
             "minecraft:planks/crimson/fence_gate",
             "minecraft:planks/crimson/fence",
             "minecraft:planks/crimson/stairs",
             "minecraft:planks/crimson/slabs",
             "minecraft:planks/crimson/trapdoor",
             "minecraft:planks/crimson/sticks",
-            "minecraft:planks/crimson/pressure_plate"
+            "minecraft:planks/crimson/pressure_plate",
+            "minecraft:planks/crimson/ladder",
+            
+            "minecraft:wood/crimson/fence_gate",
+            "minecraft:wood/crimson/fence",
+            "minecraft:wood/crimson/stairs",
+            "minecraft:wood/crimson/slabs",
+            "minecraft:wood/crimson/trapdoor",
+            "minecraft:wood/crimson/sticks",
+            "minecraft:wood/crimson/pressure_plate",
+            "minecraft:wood/crimson/ladder"
         ]
     },
     "parent": "minecraft:recipe/wood/cherry/cherry",

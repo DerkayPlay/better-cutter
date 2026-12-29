@@ -20,6 +20,26 @@
                 ]
             }
         },
+        "has_mangrove_wood": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:mangrove_wood"
+                    }
+                ]
+            }
+        },
+        "has_stripped_mangrove_wood": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:stripped_mangrove_wood"
+                    }
+                ]
+            }
+        },
         "has_mangrove_planks": {
             "trigger": "minecraft:inventory_changed",
             "conditions": {
@@ -35,6 +55,8 @@
         [
             "has_mangrove_log",
             "has_stripped_mangrove_log",
+            "has_mangrove_log",
+            "has_stripped_mangrove_log",
             "has_mangrove_planks"
         ]
     ],
@@ -47,13 +69,25 @@
             "minecraft:logs/mangrove/trapdoor",
             "minecraft:logs/mangrove/sticks",
             "minecraft:logs/mangrove/pressure_plate",
+            "minecraft:logs/mangrove/ladder",
+
             "minecraft:planks/mangrove/fence_gate",
             "minecraft:planks/mangrove/fence",
             "minecraft:planks/mangrove/stairs",
             "minecraft:planks/mangrove/slabs",
             "minecraft:planks/mangrove/trapdoor",
             "minecraft:planks/mangrove/sticks",
-            "minecraft:planks/mangrove/pressure_plate"
+            "minecraft:planks/mangrove/pressure_plate",
+            "minecraft:planks/mangrove/ladder",
+
+            "minecraft:wood/mangrove/fence_gate",
+            "minecraft:wood/mangrove/fence",
+            "minecraft:wood/mangrove/stairs",
+            "minecraft:wood/mangrove/slabs",
+            "minecraft:wood/mangrove/trapdoor",
+            "minecraft:wood/mangrove/sticks",
+            "minecraft:wood/mangrove/pressure_plate",
+            "minecraft:wood/mangrove/ladder"
         ]
     },
     "parent": "minecraft:recipe/wood/jungle/jungle",

@@ -20,6 +20,26 @@
                 ]
             }
         },
+        "has_birch_wood": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:birch_wood"
+                    }
+                ]
+            }
+        },
+        "has_stripped_birch_wood": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:stripped_birch_wood"
+                    }
+                ]
+            }
+        },
         "has_birch_planks": {
             "trigger": "minecraft:inventory_changed",
             "conditions": {
@@ -35,6 +55,8 @@
         [
             "has_birch_log",
             "has_stripped_birch_log",
+            "has_birch_wood",
+            "has_stripped_birch_wood",
             "has_birch_planks"
         ]
     ],
@@ -47,13 +69,25 @@
             "minecraft:logs/birch/trapdoor",
             "minecraft:logs/birch/sticks",
             "minecraft:logs/birch/pressure_plate",
+            "minecraft:logs/birch/ladder",
+
             "minecraft:planks/birch/fence_gate",
             "minecraft:planks/birch/fence",
             "minecraft:planks/birch/stairs",
             "minecraft:planks/birch/slabs",
             "minecraft:planks/birch/trapdoor",
             "minecraft:planks/birch/sticks",
-            "minecraft:planks/birch/pressure_plate"
+            "minecraft:planks/birch/pressure_plate",
+            "minecraft:planks/birch/ladder",
+
+            "minecraft:wood/birch/fence_gate",
+            "minecraft:wood/birch/fence",
+            "minecraft:wood/birch/stairs",
+            "minecraft:wood/birch/slabs",
+            "minecraft:wood/birch/trapdoor",
+            "minecraft:wood/birch/sticks",
+            "minecraft:wood/birch/pressure_plate",
+            "minecraft:wood/birch/ladder"
         ]
     },
     "parent": "minecraft:recipe/wood/bamboo/bamboo",

@@ -20,6 +20,26 @@
                 ]
             }
         },
+        "has_spruce_wood": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:spruce_wood"
+                    }
+                ]
+            }
+        },
+        "has_stripped_spruce_wood": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:stripped_spruce_wood"
+                    }
+                ]
+            }
+        },
         "has_spruce_planks": {
             "trigger": "minecraft:inventory_changed",
             "conditions": {
@@ -35,6 +55,8 @@
         [
             "has_spruce_log",
             "has_stripped_spruce_log",
+            "has_spruce_wood",
+            "has_stripped_spruce_wood",
             "has_spruce_planks"
         ]
     ],
@@ -47,13 +69,25 @@
             "minecraft:logs/spruce/trapdoor",
             "minecraft:logs/spruce/sticks",
             "minecraft:logs/spruce/pressure_plate",
+            "minecraft:logs/spruce/ladder",
+
             "minecraft:planks/spruce/fence_gate",
             "minecraft:planks/spruce/fence",
             "minecraft:planks/spruce/stairs",
             "minecraft:planks/spruce/slabs",
             "minecraft:planks/spruce/trapdoor",
             "minecraft:planks/spruce/sticks",
-            "minecraft:planks/spruce/pressure_plate"
+            "minecraft:planks/spruce/pressure_plate",
+            "minecraft:planks/spruce/ladder",
+
+            "minecraft:wood/spruce/fence_gate",
+            "minecraft:wood/spruce/fence",
+            "minecraft:wood/spruce/stairs",
+            "minecraft:wood/spruce/slabs",
+            "minecraft:wood/spruce/trapdoor",
+            "minecraft:wood/spruce/sticks",
+            "minecraft:wood/spruce/pressure_plate",
+            "minecraft:wood/spruce/ladder"
         ]
     },
     "parent": "minecraft:recipe/wood/poplar/poplar",

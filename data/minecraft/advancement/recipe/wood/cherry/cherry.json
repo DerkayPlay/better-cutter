@@ -10,12 +10,32 @@
                 ]
             }
         },
+        "has_stripped_cherry_log": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:stripped_cherry_log"
+                    }
+                ]
+            }
+        },
         "has_cherry_wood": {
             "trigger": "minecraft:inventory_changed",
             "conditions": {
                 "items": [
                     {
                         "items": "minecraft:cherry_wood"
+                    }
+                ]
+            }
+        },
+        "has_stripped_cherry_wood": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:stripped_cherry_wood"
                     }
                 ]
             }
@@ -34,7 +54,9 @@
     "requirements": [
         [
             "has_cherry_log",
+            "has_stripped_cherry_log",
             "has_cherry_wood",
+            "has_stripped_cherry_wood",
             "has_cherry_planks"
         ]
     ],
@@ -47,13 +69,25 @@
             "minecraft:logs/cherry/trapdoor",
             "minecraft:logs/cherry/sticks",
             "minecraft:logs/cherry/pressure_plate",
+            "minecraft:logs/cherry/ladder",
+
             "minecraft:planks/cherry/fence_gate",
             "minecraft:planks/cherry/fence",
             "minecraft:planks/cherry/stairs",
             "minecraft:planks/cherry/slabs",
             "minecraft:planks/cherry/trapdoor",
             "minecraft:planks/cherry/sticks",
-            "minecraft:planks/cherry/pressure_plate"
+            "minecraft:planks/cherry/pressure_plate",
+            "minecraft:planks/cherry/ladder",
+
+            "minecraft:wood/cherry/fence_gate",
+            "minecraft:wood/cherry/fence",
+            "minecraft:wood/cherry/stairs",
+            "minecraft:wood/cherry/slabs",
+            "minecraft:wood/cherry/trapdoor",
+            "minecraft:wood/cherry/sticks",
+            "minecraft:wood/cherry/pressure_plate",
+            "minecraft:wood/cherry/ladder"
         ]
     },
     "parent": "minecraft:recipe/wood/birch/birch",
