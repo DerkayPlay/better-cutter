@@ -1,6 +1,6 @@
 {
     "pack": {
-        "min_format": 101.1,
+        "min_format": 129,
         "max_format": 150,
         "description": "Allows wood inside of the stonecutter"
     },
